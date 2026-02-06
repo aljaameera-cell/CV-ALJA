@@ -1,0 +1,47 @@
+body {
+  font-family: sans-serif;
+}
+header {
+  background-color: #d1e9d3;
+  display: flex;
+}
+.header-container {
+  margin: 30px;
+  display: flex;
+}
+.image {
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+  align-self: center;
+}
+
+.contact-info {
+  display: flex;
+}
+.droite {
+  margin-top: 20px;
+  margin-left: 30px;
+}
+#naiss {
+  font-size: medium;
+  margin-bottom: 40px;
+}
+.se1 {
+  margin-left: 20px;
+  font-family: sans-serif;
+  font-style: normal;
+}
+main section h1 {
+  border-top: 3px solid;
+  text-underline-offset: 5px;
+}
+.ski {
+  font-size: large;
+  font-weight: bolder;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+main section p {
+  margin-left: 25px;
+}
